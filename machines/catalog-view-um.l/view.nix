@@ -10,7 +10,7 @@ mkView {
   src = fetchFromGitHub {
     owner = "UM-LPM";
     repo = "short-courses";
-    rev = "bfc840e82745c1661ed45d0b5c416d1f2d1e2a11";
+    rev = "434628b6f5c4eb31a65819de5fe108eff571cb2d";
     hash = "sha256-vLa8Wx8WbCGGBZe8GflRJ8bxaCpDMbvhQhrFzdiXKC0=";
   };
   courses = mkCourses {

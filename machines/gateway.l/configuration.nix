@@ -151,6 +151,12 @@
       "upravljanje.krajsa-izobrazevanja.um.si" = {
         inherit email;
       };
+      "mikrodokazila.um.si" = {
+        inherit email;
+      };
+      "prijave.mikrodokazila.um.si" = {
+        inherit email;
+      };
       "strokovne-dejavnosti.feri.um.si" = {
         inherit email;
       };
@@ -662,6 +668,18 @@
       "krajsa-izobrazevanja.um.si" = {
         addSSL = true;
         enableACME = true;
+        globalRedirect = "mikrodokazila.um.si";
+        redirectCode = 302;
+      };
+      "upravljanje.krajsa-izobrazevanja.um.si" = {
+        addSSL = true;
+        enableACME = true;
+        globalRedirect = "prijave.mikrodokazila.um.si";
+        redirectCode = 302;
+      };
+      "mikrodokazila.um.si" = {
+        addSSL = true;
+        enableACME = true;
 
         locations."/" = {
           recommendedProxySettings = true;
@@ -669,7 +687,6 @@
         };
         extraConfig = ''
           add_header Cache-Control "no-cache, must-revalidate";
-          add_header X-Robots-Tag "noindex, nofollow, nosnippet, noarchive";
         '';
       };
       "mini-academy.rwx.si" = {
@@ -711,7 +728,7 @@
           add_header X-Robots-Tag "noindex, nofollow, nosnippet, noarchive";
         '';
       };
-      "upravljanje.krajsa-izobrazevanja.um.si" = {
+      "prijave.mikrodokazila.um.si" = {
         addSSL = true;
         enableACME = true;
 

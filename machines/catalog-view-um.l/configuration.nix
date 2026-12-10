@@ -40,7 +40,7 @@ in
       enable = true;
       serverUrl = "https://upravljanje-katalog.um.si/api";
       privacyPolicyUrl = "https://feri.um.si/o-nas/dokumentno-sredisce/zasebnost/";
-      shortCoursesUrl = "https://krajsa-izobrazevanja.um.si";
+      shortCoursesUrl = "https://mikrodokazila.um.si";
       requireDateOfBirth = true;
       timestamp = courses.revision;
       coursePicturesAddress = "https://upravljanje-katalog.um.si/";

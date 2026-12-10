@@ -100,8 +100,8 @@
       enable = true;
       serverUrl = "https://upravljanje-katalog.um.si/api";
       privacyPolicyUrl = "https://feri.um.si/o-nas/dokumentno-sredisce/zasebnost/";
-      coursesUrl = "https://upravljanje.krajsa-izobrazevanja.um.si/course-data.json";
-      shortCoursesUrl = "https://krajsa-izobrazevanja.um.si";
+      coursesUrl = "https://prijave.mikrodokazila.um.si/course-data.json";
+      shortCoursesUrl = "https://mikrodokazila.um.si";
       clientId = "catalog-web-scms-um";
       issuerUri = "https://login.lpm.feri.um.si/oidc";
       redirectUriWeb = "https://upravljanje-katalog.um.si/login";

@@ -391,11 +391,11 @@
         "nixpkgs-unstable": "nixpkgs-unstable_7"
       },
       "locked": {
-        "lastModified": 1797238590,
-        "narHash": "sha256-R61owd4tjv9xbTw4iQpO+R7+93qXQWQeKvgc7E/7WUc=",
+        "lastModified": 1797240629,
+        "narHash": "sha256-QaGff7hjo5malm2qk4Z2CMHaHDwwEcLLwbqsQJmvh04=",
         "owner": "UM-LPM",
         "repo": "short-courses-catalog",
-        "rev": "78062970954fa698e38715bbd0df037d835d1c04",
+        "rev": "f5a6d9938b48d309e39470a01c7f0f217d6757f0",
         "type": "github"
       },
       "original": {

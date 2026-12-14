@@ -11,7 +11,7 @@ mkView {
     owner = "UM-LPM";
     repo = "short-courses";
     rev = "6de4c26b7e13e48a025c4205fe11e14b6c689658";
-    hash = "sha256-XwiDjGFLu16O3bxOb/D4+pBQkgoundMWoj2Eo+ntJPw=";
+    hash = "sha256-bKfS6uyCET1639w1SgksDLrSAUcu/fpI/9OBMWXYnaU=";
   };
   courses = mkCourses {
     catalog = catalogId;
